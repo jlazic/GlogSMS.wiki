@@ -34,5 +34,5 @@ Create directory to store your virtualenv's
 and add these line so end of your ~/.bashrc
 
     export WORKON_HOME=~/.virtualenvs
-    . /usr/local/bin/virtualenvwrapper.sh
+    source /usr/local/bin/virtualenvwrapper.sh
 
