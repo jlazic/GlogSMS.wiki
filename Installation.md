@@ -6,3 +6,9 @@ First you will need Linux box, development and testing is done on Ubuntu 14.04, 
 * rabittmq
 * apache/nginx
 
+### Setup python environment
+
+Install python and python development libs
+
+`sudo apt install python python-dev`
+
