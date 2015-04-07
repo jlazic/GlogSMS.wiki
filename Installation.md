@@ -6,13 +6,13 @@ First you will need Linux box, development and testing is done on Ubuntu 14.04, 
 * rabittmq
 * apache/nginx
 
-### Setup python environment
+### Preparing python environment
 
-Install python and python development libs
+Install python, python development libs and libxml dependencies. Build-essential meta package will install all tools needed for compiling libxml and optionally postgresql connector for python.
 
-`sudo apt install python python-dev`
+`sudo apt install python python-dev libxml2-dev libxslt1-dev lib32z1-dev build-essential`
 
-Now that you have python, you should install setuptools (https://pypi.python.org/pypi/setuptools) and  pip (https://pypi.python.org/pypi/pip)
+Now that you have python, you should install setuptools (<https://pypi.python.org/pypi/setuptools>) and  pip (<https://pypi.python.org/pypi/pip>)
 
 `curl https://bitbucket.org/pypa/setuptools/raw/bootstrap/ez_setup.py | sudo python -`
 
@@ -36,3 +36,51 @@ and add these line so end of your ~/.bashrc
     export WORKON_HOME=~/.virtualenvs
     source /usr/local/bin/virtualenvwrapper.sh
 
+Run this, or logoff, and logon again to apply new settings in BASH
+
+`source ~/.bashrc`
+
+#### Create virtualenv
+
+Using virtualenvwrapper create new virtual environment. You can call it whatever you like, I will use "sms"
+
+`mkvirtualenv sms`
+
+This will create new virtual environment, and activate it for you. You will notice that you PS1 prompt has been prepended with "(sms)", this is indicator that you are now in virtualenv environment. Feel free to be amazed with the fact that now you have independent python environment, ie.
+
+    (sms)josip@ubuntu:~$ which python
+    /home/josip/.virtualenvs/sms/bin/python
+
+From now run all command inside this virtualenv. You can exit virtualenvironment using `deactivate` command, and activate it againg using `workon sms` command. You can read more about using virtualenv here: <http://virtualenv.readthedocs.org/en/latest/>
+
+### Download code
+
+You can either use git (<http://git-scm.com/>) or download code in zip archive.
+
+#### git (right) way
+
+First install git
+
+`sudo apt install git`
+
+than create dir where you will place code
+
+`mkdir ~/sites/sms`
+
+position yourself in that dir
+
+`cd ~/sites/`
+
+and finally, clone git repo
+
+`git clone https://github.com/jlazic/glog-sms-gateway.git sms/`
+
+#### zip (wrong) way
+
+Download repo from here (<https://github.com/jlazic/glog-sms-gateway>) as .zip archive, unzip content from archive to ~/sites/sms.
+
+### Configuring glog sms gateway
+
+At this point you should have fully functional virtualenv, and downloaded glog project in ~/sites/sms. It's time to install all requirements with pip. Ensure that you are inside virtualenv (run `workon sms`), and that you are inside ~/sites/sms (run `cd ~/sites/sms`).
+
+`pip install -r requirements.txt`
