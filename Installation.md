@@ -97,7 +97,14 @@ If you get error _ImportError: No module named debug_toolbar_ I would take a gue
 
 `pip install -r requirements-dev.txt` 
 
-This will create tables inside database, and ask you to create initial user. This user will have Superuser permissions. If you need more superusers you can create them either using manage.py command `python manage.py createsuperuser --username=jie --email=jim@domain.com`, or via Admin interface. More on this topic is covered in Django's documentation: <https://docs.djangoproject.com/en/1.8/topics/auth/default/>.
+This will create tables inside database, and ask you to create initial user. This user will have Superuser permissions. If you need more superusers you can create them either using manage.py command `python manage.py createsuperuser --username=jim --email=jim@domain.com`, or via Admin interface. More on this topic is covered in Django's documentation: <https://docs.djangoproject.com/en/1.8/topics/auth/default/>.
 
-Now you can run Django integrated development server and take a look at 
+Now you can run Django integrated development server
 
+`python manage.py runserver 0.0.0.0:8000`
+
+instead of _0.0.0.0:8000_ you can use real IP or 127.0.0.1, even different port. Again, if you want to know more head for Django documentation <https://docs.djangoproject.com/en/1.8/ref/django-admin/#runserver-port-or-address-port>.
+
+Now open http://your.ip.address:8000/ and you should be presented with login form, here you can login with superadmin user created few steps back.
+
+![Login form](https://raw.githubusercontent.com/jlazic/glog-sms-gateway/gh-pages/wiki/images/sms-login-form.png)
