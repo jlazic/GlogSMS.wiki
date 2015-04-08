@@ -87,4 +87,7 @@ This project is built using Django Web Framework (<https://www.djangoproject.com
 
 You can view content of this file here: <https://github.com/jlazic/glog-sms-gateway/blob/master/project/example_local_settings.py>.
 Settings in local_settings.py override those set in settings.py, and if you need to change something you are encouraged to override it in local_settings.py. This way future updates will not overwrite your custom changes.
-You can take a peek in settings.py to see what can be overridden; like Gandalf said to cpt. Kirk: "Use the source, young Padawan".
+You can take a peek in settings.py to see what can be overridden.
+
+Like Gandalf said to cpt. Kirk: "Use the source, young Padawan".
+
