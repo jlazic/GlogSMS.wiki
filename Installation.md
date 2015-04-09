@@ -107,4 +107,4 @@ instead of _0.0.0.0:8000_ you can use real IP or 127.0.0.1, even different port.
 
 Now open http://your.ip.address:8000/ and you should be presented with login form, here you can login with superadmin user created few steps back.
 
-![Login form](https://raw.githubusercontent.com/jlazic/glog-sms-gateway/gh-pages/wiki/images/sms-login-form.png)
+![Login form](https://raw.githubusercontent.com/jlazic/glog-sms-gateway.wiki/master/images/sms-login-form.png)
