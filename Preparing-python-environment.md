@@ -1,5 +1,3 @@
-### Preparing python environment
-
 Install python, python development libs and libxml dependencies. Build-essential meta package will install all tools needed for compiling libxml and optionally postgresql connector for python.
 
 `sudo apt install python python-dev libxml2-dev libxslt1-dev lib32z1-dev build-essential`
