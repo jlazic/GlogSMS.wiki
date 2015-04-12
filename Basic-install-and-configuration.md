@@ -36,7 +36,7 @@ This project is built using Django Web Framework (<https://www.djangoproject.com
 
 `cp -v project/example_local_settings.py project/local_settings.py`
 
-You can view content of this file here: <https://github.com/jlazic/glog-sms-gateway/blob/master/project/example_local_settings.py>.
+You can view content of this file here: <https://github.com/jlazic/GlogSMS/blob/master/project/example_local_settings.py>.
 Settings in local_settings.py override those set in settings.py, and if you need to change something you are encouraged to override it in local_settings.py. This way future updates will not overwrite your custom changes.
 You can take a peek in settings.py to see what can be overridden. Like Gandalf said to cpt. Kirk: "Use the source, young Padawan".
 
@@ -58,4 +58,4 @@ instead of _0.0.0.0:8000_ you can use real IP or 127.0.0.1, even different port.
 
 Now open http://your.ip.address:8000/ and you should be presented with login form, here you can login with superadmin user created few steps back.
 
-![Login form](https://raw.githubusercontent.com/wiki/jlazic/glog-sms-gateway/images/sms-login-form.png)
+![Login form](https://raw.githubusercontent.com/wiki/jlazic/GlogSMS/images/sms-login-form.png)
