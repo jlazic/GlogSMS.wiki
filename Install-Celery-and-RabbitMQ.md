@@ -16,3 +16,6 @@ And restart RabbitMQ service
 
 Now you have functional RabbitMQ server. Web interface is on listening on http://[your server's IP]:15672/, username and password are **guest**. I would advice on changing guest password. You can do that by logging in to web management interface, the same interface where you need to add new user, and virtual host.
 
+You can add new user by going to Admin > Users > Add a user in RabbitMQ management interface, username and password for this new user must be entered in `project/local_settings.py`. After creating user create RabbitMQ virtualhost named *sms*, and than give user created in previous step permissions to that virtualhost.
+
+
