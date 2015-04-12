@@ -10,7 +10,7 @@ First install git
 
 than create dir where you will place code
 
-`mkdir ~/sites/sms`
+`mkdir -p ~/sites/sms`
 
 position yourself in that dir
 
