@@ -8,7 +8,7 @@ Now that you have python, you should install setuptools (<https://pypi.python.or
 
 and pip
 
-`curl https://raw.githubusercontent.com/pypa/pip/master/contrib/get-pip.py | python -`
+`curl https://raw.githubusercontent.com/pypa/pip/master/contrib/get-pip.py | sudo python -`
 
 Now that you have functional pip, use it to install virtualenv, and virtualenvwrapper
 
