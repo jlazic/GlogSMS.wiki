@@ -18,11 +18,11 @@ position yourself in that dir
 
 and finally, clone git repo
 
-`git clone https://github.com/jlazic/glog-sms-gateway.git sms/`
+`git clone https://github.com/jlazic/GlogSMS.git sms/`
 
 #### zip (wrong) way
 
-Download repo from here (<https://github.com/jlazic/glog-sms-gateway>) as .zip archive, unzip content from archive to ~/sites/sms.
+Download repo from here (<https://github.com/jlazic/GlogSMS>) as .zip archive, unzip content from archive to ~/sites/sms.
 
 ### Configuration
 
