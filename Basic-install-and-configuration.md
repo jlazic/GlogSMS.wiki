@@ -30,7 +30,7 @@ At this point you should have fully functional virtualenv, and downloaded glog p
 
 `pip install -r requirements.txt`
 
-If everything goes OK, you will see message "Successfully installed Django-1.8 defusedxml-0.4.1 django-braces-1.4.0 django-cors-headers-1.0.0 django-extensions-1.5.2...".
+If everything goes OK, you will see message _"Successfully installed Django-1.8 defusedxml-0.4.1 django-braces-1.4.0 django-cors-headers-1.0.0 django-extensions-1.5.2..."_.
 
 This project is built using Django Web Framework (<https://www.djangoproject.com/>), people familiar with this framework will recognize next few commands. First is to copy example settings and edit them to your needs.
 
