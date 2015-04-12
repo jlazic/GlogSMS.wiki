@@ -1,0 +1,61 @@
+### Download code
+
+You can either use git (<http://git-scm.com/>) or download code in zip archive.
+
+#### git (right) way
+
+First install git
+
+`sudo apt install git`
+
+than create dir where you will place code
+
+`mkdir ~/sites/sms`
+
+position yourself in that dir
+
+`cd ~/sites/`
+
+and finally, clone git repo
+
+`git clone https://github.com/jlazic/glog-sms-gateway.git sms/`
+
+#### zip (wrong) way
+
+Download repo from here (<https://github.com/jlazic/glog-sms-gateway>) as .zip archive, unzip content from archive to ~/sites/sms.
+
+### Configuration
+
+At this point you should have fully functional virtualenv, and downloaded glog project in ~/sites/sms. It's time to install all requirements with pip. Ensure that you are inside virtualenv (run `workon sms`), and that you are inside ~/sites/sms (run `cd ~/sites/sms`).
+
+`pip install -r requirements.txt`
+
+If everything goes OK, you will see message "Successfully installed Django...".
+
+This project is built using Django Web Framework (<https://www.djangoproject.com/>), people familiar with this framework will recognize next few commands. First is to copy example settings and edit them to your needs.
+
+`cp -v project/example_local_settings.py project/local_settings.py`
+
+You can view content of this file here: <https://github.com/jlazic/glog-sms-gateway/blob/master/project/example_local_settings.py>.
+Settings in local_settings.py override those set in settings.py, and if you need to change something you are encouraged to override it in local_settings.py. This way future updates will not overwrite your custom changes.
+You can take a peek in settings.py to see what can be overridden. Like Gandalf said to cpt. Kirk: "Use the source, young Padawan".
+
+When you finish editing local_settings.py you can run Django command
+
+`python manage.py syncdb`
+
+If you get error _ImportError: No module named debug_toolbar_ I would take a guess and say that you have _DEBUG = True_ in local_settings.py. Now you can either set DEBUG var to False, or install development dependencies using command
+
+`pip install -r requirements-dev.txt` 
+
+This will create tables inside database, and ask you to create initial user. This user will have Superuser permissions. If you need more superusers you can create them either using manage.py command `python manage.py createsuperuser --username=jim --email=jim@domain.com`, or via Admin interface. More on this topic is covered in Django's documentation: <https://docs.djangoproject.com/en/1.8/topics/auth/default/>.
+
+Now you can run Django integrated development server
+
+`python manage.py runserver 0.0.0.0:8000`
+
+instead of _0.0.0.0:8000_ you can use real IP or 127.0.0.1, even different port. Again, if you want to know more head for Django documentation <https://docs.djangoproject.com/en/1.8/ref/django-admin/#runserver-port-or-address-port>.
+
+Now open http://your.ip.address:8000/ and you should be presented with login form, here you can login with superadmin user created few steps back.
+
+![Login form](https://raw.githubusercontent.com/wiki/jlazic/glog-sms-gateway/images/sms-login-form.png)
