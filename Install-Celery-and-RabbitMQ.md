@@ -22,7 +22,7 @@ You can add new user by going to Admin > Users > Add a user in RabbitMQ manageme
 
 ![Add new RabbitMQ user](https://raw.githubusercontent.com/wiki/jlazic/GlogSMS/images/sms_rabbitmq-2.png)
 
-![https://raw.githubusercontent.com/wiki/jlazic/GlogSMS/images/sms_rabbitmq-3.png](Add new RabbitMQ virtual host)
+![Add new RabbitMQ virtual host](https://raw.githubusercontent.com/wiki/jlazic/GlogSMS/images/sms_rabbitmq-3.png)
 
 ![Give permission to new user](https://raw.githubusercontent.com/wiki/jlazic/GlogSMS/images/sms_rabbitmq-5.png)
 
