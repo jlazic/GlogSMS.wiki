@@ -12,4 +12,4 @@ First you will need Linux box, development and testing is done on Ubuntu 14.04, 
 [Preparing python environment](Preparing python environment)
 
 ### Step 2
-[Basic install and configuration]()
+[Basic install and configuration](Basic install and configuration)
