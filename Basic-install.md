@@ -1,5 +1,3 @@
-First you will need Linux box, development and testing is done on Ubuntu 14.04, but any Linux capable of running Python 2.7 will suffice. Python, database (sqlite, mysql or postgresql) and rabbitmq are only mandatory software requirements, other requirements are optional.
-
 ### Preparing python environment
 
 Install python, python development libs and libxml dependencies. Build-essential meta package will install all tools needed for compiling libxml and optionally postgresql connector for python.
