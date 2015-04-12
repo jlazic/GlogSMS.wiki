@@ -6,4 +6,7 @@ After few hours of google-foo EnvayaSMS was found, and only thing missing is web
 
 ## Installation
 
+First you will need Linux box, development and testing is done on Ubuntu 14.04, but any Linux capable of running Python 2.7 will suffice. Python, database (sqlite, mysql or postgresql) and rabbitmq are only mandatory software requirements, other requirements are optional.
+
+### 
 [Basic install](Basic install)
