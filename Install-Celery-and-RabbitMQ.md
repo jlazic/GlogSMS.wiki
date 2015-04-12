@@ -18,4 +18,12 @@ Now you have functional RabbitMQ server. Web interface is on listening on http:/
 
 You can add new user by going to Admin > Users > Add a user in RabbitMQ management interface, username and password for this new user must be entered in `project/local_settings.py`. After creating user create RabbitMQ virtualhost named *sms*, and than give user created in previous step permissions to that virtualhost.
 
+![Login to RabbitMQ web interface](https://raw.githubusercontent.com/wiki/jlazic/GlogSMS/images/sms_rabbitmq-1.png)
 
+![Add new RabbitMQ user](https://raw.githubusercontent.com/wiki/jlazic/GlogSMS/images/sms_rabbitmq-2.png)
+
+![https://raw.githubusercontent.com/wiki/jlazic/GlogSMS/images/sms_rabbitmq-3.png](Add new RabbitMQ virtual host)
+
+![Give permission to new user](https://raw.githubusercontent.com/wiki/jlazic/GlogSMS/images/sms_rabbitmq-5.png)
+
+![Modify RabbitMQ URL in local_settings.py](https://raw.githubusercontent.com/wiki/jlazic/GlogSMS/images/sms_rabbitmq-4.png)
