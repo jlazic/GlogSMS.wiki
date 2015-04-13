@@ -41,3 +41,5 @@ Add new virtual host
 Set permissions for user sms on sms virtual host
 
 `rabbitmqctl set_permissions -p sms sms ".*" ".*" ".*"`
+
+Congrats, you have configured AMQP broker. You have functional system, but before opening celebratory champaign take a look at step 4, where I explain howto prepare GlogSMS for production usage.
