@@ -69,3 +69,5 @@ instead of _0.0.0.0:8000_ you can use real IP or 127.0.0.1, even different port.
 Now open http://your.ip.address:8000/ and you should be presented with login form, here you can login with superadmin user created few steps back.
 
 ![Login form](https://raw.githubusercontent.com/wiki/jlazic/GlogSMS/images/sms-login-form.png)
+
+Although it seems like you have fully functional SMS gateway, you must proceed to step 3, and configure RabiitMQ.
