@@ -31,10 +31,13 @@ You can add new user by going to Admin > Users > Add a user in RabbitMQ manageme
 Alternative to using web management interface is using `rabbitmqctl` CLI command.
 
 Create user
+
 `sudo rabbitmqctl add_user sms password`
 
 Add new virtual host
+
 `sudo rabbitmqctl add_vhost sms`
 
 Set permissions for user sms on sms virtual host
+
 `rabbitmqctl set_permissions -p sms sms ".*" ".*" ".*"`
