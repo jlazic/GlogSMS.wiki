@@ -50,11 +50,15 @@ and
 
 `python manage.py migrate`
 
+This will create tables inside database, and populate tables with initial data. Next step is to create initial user with superuser permissions. This user can access Admin interfate, and you can create him using manage.py command
+
+`python manage.py createsuperuser`
+
+More on this topic is covered in Django's documentation: <https://docs.djangoproject.com/en/1.8/topics/auth/default/>.
+
 If you get error _ImportError: No module named debug_toolbar_ I would take a guess and say that you have _DEBUG = True_ in local_settings.py. Now you can either set DEBUG var to False, or install development dependencies using command
 
-`pip install -r requirements-dev.txt` 
-
-This will create tables inside database, and ask you to create initial user. This user will have Superuser permissions. If you need more superusers you can create them either using manage.py command `python manage.py createsuperuser --username=jim --email=jim@domain.com`, or via Admin interface. More on this topic is covered in Django's documentation: <https://docs.djangoproject.com/en/1.8/topics/auth/default/>.
+`pip install -r requirements-dev.txt`
 
 Now you can run Django integrated development server
 
