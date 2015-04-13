@@ -12,8 +12,8 @@ and pip
 
 Now that you have functional pip, use it to install virtualenv, and virtualenvwrapper
 
-    sudo pip install virtualenv
-    sudo pip install virtualenvwrapper
+    sudo -H pip install virtualenv
+    sudo -H pip install virtualenvwrapper
 
 Virtualenv enables us to create isolated python environment, where every environment has it's own set of python libraries. Virtuelenvwrapper is set of bash scripts that make work with virtualenv more enjoyable. From now on all instalations will run under "normal" user account, and not with sudo/root.
 
