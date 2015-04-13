@@ -12,6 +12,6 @@ First you will need Linux box, development and testing is done on Ubuntu 14.04, 
 
 ### Step 2: [Basic install and configuration](Basic install and configuration)
 
-### Step 3: [Install Celery and RabbitMQ](Install Celery and RabbitMQ)
+### Step 3: [Install and configure RabbitMQ](Install and configure RabbitMQ)
 
 ### Step 4: [Supervisor and Gunicorn](Supervisor and Gunicorn)
