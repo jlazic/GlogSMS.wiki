@@ -39,10 +39,16 @@ This project is built using Django Web Framework (<https://www.djangoproject.com
 You can view content of this file here: <https://github.com/jlazic/GlogSMS/blob/master/project/example_local_settings.py>.
 Settings in local_settings.py override those set in settings.py, and if you need to change something you are encouraged to override it in local_settings.py. This way future updates will not overwrite your custom changes.
 You can take a peek in settings.py to see what can be overridden. Like Gandalf said to cpt. Kirk: "Use the source, young Padawan".
+One thing that you will want to change is *DEBUG = True*, you want to set this to *False*, or you will need to install development requirements with command `pip install -r requirements-dev.txt`.
+By default sqlite (<http://www.sqlite.org>) database is being used. This database is valid option if you don't expect to send many messages, and have multiple servers sending messages at once. By many messages I mean more than 30 messages per minute in burst. If you think sqlite will not suffice, install MySQL, or PostgresSQL, create DB and DB user, and configure settings in local_settings.py as described in Django documentation (<https://docs.djangoproject.com/en/1.8/ref/databases/>).
 
 When you finish editing local_settings.py you can run Django command
 
-`python manage.py syncdb`
+`python manage.py makemigrations`
+
+and
+
+`python manage.py migrate`
 
 If you get error _ImportError: No module named debug_toolbar_ I would take a guess and say that you have _DEBUG = True_ in local_settings.py. Now you can either set DEBUG var to False, or install development dependencies using command
 
