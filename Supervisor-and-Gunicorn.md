@@ -30,4 +30,6 @@ After restarting supervisor you can use _supervisorctl_ to manage it. Ie.
 
 `sudo supervisorctl status`
 
-will print status of running apps. If you have __STARTING_ status, just wait few seconds and you will see _RUNNING_ under status column. Of there are some problems take a look at log files in _celeryworke.log_ and _gunicorn.log_.
+will print status of running apps. If you have __STARTING_ status, just wait few seconds and you will see _RUNNING_ under status column. Of there are some problems take a look at log files in _celeryworker.log_ and _gunicorn.log_.
+
+![](https://raw.githubusercontent.com/wiki/jlazic/GlogSMS/images/sms-supervisorctl-1.png)
