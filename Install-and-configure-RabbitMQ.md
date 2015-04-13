@@ -12,9 +12,11 @@ Enable management web interface
 
 And restart RabbitMQ service
 
-`sudo service restart rabbitmq-server`
+`sudo service rabbitmq-server restart`
 
 Now you have functional RabbitMQ server. Web interface is on listening on http://[your server's IP]:15672/, username and password are **guest**. I would advice on changing guest password. You can do that by logging in to web management interface, the same interface where you need to add new user, and virtual host.
+
+### Configure RabbitMQ via web interface
 
 You can add new user by going to Admin > Users > Add a user in RabbitMQ management interface, username and password for this new user must be entered in `project/local_settings.py`. After creating user create RabbitMQ virtualhost named *sms*, and than give user created in previous step permissions to that virtualhost.
 
@@ -28,13 +30,20 @@ You can add new user by going to Admin > Users > Add a user in RabbitMQ manageme
 
 ![Modify RabbitMQ URL in local_settings.py](https://raw.githubusercontent.com/wiki/jlazic/GlogSMS/images/sms_rabbitmq-4.png)
 
+### Configure RabbitMQ via CLI interface
+
 Alternative to using web management interface is using `rabbitmqctl` CLI command.
 
 Create user
+
 `sudo rabbitmqctl add_user sms password`
 
 Add new virtual host
+
 `sudo rabbitmqctl add_vhost sms`
 
 Set permissions for user sms on sms virtual host
+
 `rabbitmqctl set_permissions -p sms sms ".*" ".*" ".*"`
+
+Congrats, you have configured AMQP broker. You have functional system, but before opening celebratory champaign take a look at step 4, where I explain howto prepare GlogSMS for production usage.
