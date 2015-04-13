@@ -12,7 +12,7 @@ Enable management web interface
 
 And restart RabbitMQ service
 
-`sudo service restart rabbitmq-server`
+`sudo service rabbitmq-server restart`
 
 Now you have functional RabbitMQ server. Web interface is on listening on http://[your server's IP]:15672/, username and password are **guest**. I would advice on changing guest password. You can do that by logging in to web management interface, the same interface where you need to add new user, and virtual host.
 
