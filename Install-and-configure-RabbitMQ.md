@@ -27,3 +27,14 @@ You can add new user by going to Admin > Users > Add a user in RabbitMQ manageme
 ![Give permission to new user](https://raw.githubusercontent.com/wiki/jlazic/GlogSMS/images/sms_rabbitmq-5.png)
 
 ![Modify RabbitMQ URL in local_settings.py](https://raw.githubusercontent.com/wiki/jlazic/GlogSMS/images/sms_rabbitmq-4.png)
+
+Alternative to using web management interface is using `rabbitmqctl` CLI command.
+
+Create user
+`sudo rabbitmqctl add_user sms password`
+
+Add new virtual host
+`sudo rabbitmqctl add_vhost sms`
+
+Set permissions for user sms on sms virtual host
+`rabbitmqctl set_permissions -p sms sms ".*" ".*" ".*"`
