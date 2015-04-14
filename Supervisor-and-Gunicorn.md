@@ -33,3 +33,11 @@ After restarting supervisor you can use _supervisorctl_ to manage it. Ie.
 will print status of running apps. If you have __STARTING_ status, just wait few seconds and you will see _RUNNING_ under status column. Of there are some problems take a look at log files in _celeryworker.log_ and _gunicorn.log_.
 
 ![](https://raw.githubusercontent.com/wiki/jlazic/GlogSMS/images/sms-supervisorctl-1.png)
+
+If you ever need to stop, or restart both celery, and gunicorn you can do it with supervisorctl
+
+`sudo supervisorctl restart sms:*` for restarting
+
+`sudo supervisorctl stop sms:*` for stopping
+
+`sudo supervisorctl start sms:*` for starting when stopped
