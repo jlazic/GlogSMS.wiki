@@ -15,3 +15,5 @@ First you will need Linux box, development and testing is done on Ubuntu 14.04, 
 ### Step 3: [Install and configure RabbitMQ](Install and configure RabbitMQ)
 
 ### Step 4: [Supervisor and Gunicorn](Supervisor and Gunicorn)
+
+### Step 4: [Reverse proxy](nginx or Apache2)
